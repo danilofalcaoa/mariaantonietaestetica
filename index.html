@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CRIO DA MARI — técnica exclusiva que elimina gordura localizada em uma única sessão, sem corte, sem agulha. Clínica Maria Antonieta Estética em Aracaju/SE. Avaliação gratuita.">
+  <title>CRIO DA MARI — Elimine gordura localizada em 1 sessão | Maria Antonieta Estética</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Playfair+Display:wght@700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ASSET-LOGO: favicon
+       Dimensão: 32x32px e 180x180px
+       Formato: PNG com fundo transparente
+       Arquivo: assets/logo/favicon.png -->
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+
+      <a href="#hero" class="navbar__logo" aria-label="Maria Antonieta Estética — início">
+        <svg class="navbar__logo-svg" viewBox="0 0 230 56" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <text x="115" y="36"
+                text-anchor="middle"
+                font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif"
+                font-style="italic"
+                font-weight="600"
+                font-size="32"
+                fill="#D4AA4A">maria antonieta</text>
+          <text x="115" y="51"
+                text-anchor="middle"
+                font-family="'DM Sans', sans-serif"
+                font-weight="400"
+                font-size="10"
+                fill="#D4AA4A"
+                letter-spacing="4.5">esteticista</text>
+        </svg>
+      </a>
+
+      <nav class="navbar__nav" aria-label="Navegação principal">
+        <a href="#resultados" class="navbar__link">Resultados</a>
+        <a href="#servicos" class="navbar__link">Tratamentos</a>
+        <a href="#depoimentos" class="navbar__link">Depoimentos</a>
+        <a href="#faq" class="navbar__link">Dúvidas</a>
+      </nav>
+
+      <a href="https://wa.me/5579991598171?text=Olá%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avaliação%20gratuita"
+         class="btn btn--cta navbar__cta"
+         target="_blank" rel="noopener">
+        Agendar avaliação
+      </a>
+
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav class="mobile-menu__nav">
+        <a href="#resultados" class="mobile-menu__link">Resultados</a>
+        <a href="#servicos" class="mobile-menu__link">Tratamentos</a>
+        <a href="#depoimentos" class="mobile-menu__link">Depoimentos</a>
+        <a href="#faq" class="mobile-menu__link">Dúvidas</a>
+        <a href="https://wa.me/5579991598171?text=Olá%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avaliação%20gratuita"
+           class="btn btn--cta mobile-menu__cta"
+           target="_blank" rel="noopener">
+          Agendar avaliação gratuita
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <!-- ASSET-IMAGEM: hero-bg
+           Local: fundo do hero, full-width
+           Dimensão: 1400x900px
+           Contexto: interior da clínica, ambiente rosa acolhedor
+           Arquivo: assets/images/hero-bg.jpg -->
+      <div class="hero__bg"></div>
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__content">
+        <span class="hero__badge fade-up">✦ Técnica exclusiva — pioneira em Aracaju</span>
+
+        <h1 class="hero__headline fade-up">
+          Já tentou dieta, academia e massagem — e a gordura da barriga não foi.<br>
+          <em>A CRIO DA MARI elimina em uma única sessão.</em>
+        </h1>
+
+        <p class="hero__subheadline fade-up">
+          Técnica exclusiva, não invasiva — sem corte, sem agulha —
+          com resultado visível desde a primeira sessão.
+          Pioneira em Aracaju, com mais de 74 avaliações 5 estrelas no Google.
+        </p>
+
+        <div class="hero__actions fade-up">
+          <a href="https://wa.me/5579991598171?text=Olá%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avaliação%20gratuita"
+             class="btn btn--cta btn--lg"
+             target="_blank" rel="noopener">
+            Agendar minha avaliação gratuita
+          </a>
+          <a href="#resultados" class="btn btn--ghost btn--lg">
+            Ver resultados reais
+          </a>
+        </div>
+
+        <div class="hero__trust fade-up">
+          <span class="hero__trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5C518" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            5,0 no Google — 74 avaliações
+          </span>
+          <span class="hero__trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            38.100 seguidores verificados
+          </span>
+          <span class="hero__trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Avaliação gratuita · Sem compromisso
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROPOSTA ===================== -->
+    <section class="proposta" id="proposta">
+      <div class="container">
+
+        <div class="section-header fade-up">
+          <h2 class="section-title">Não é só sobre eliminar gordura.</h2>
+          <p class="section-subtitle">
+            É sobre voltar a abrir o guarda-roupa sem angústia.
+            Sobre ir à praia sem esconder o corpo. Sobre se olhar no espelho
+            e reconhecer a pessoa que você sabe que é.
+          </p>
+        </div>
+
+        <div class="valor-crio fade-up">
+          <p class="valor-crio__intro">O valor da CRIO DA MARI:</p>
+          <div class="valor-crio__items">
+            <span>Olhares de admiração</span>
+            <span>Sorriso todos os dias</span>
+            <span>Autoestima elevada</span>
+            <span>Amar o que vê no espelho</span>
+            <span>Sentir que pode tudo</span>
+          </div>
+          <p class="valor-crio__total">= <strong>INCALCULÁVEL</strong></p>
+        </div>
+
+        <div class="beneficios__grid">
+          <div class="beneficio-card fade-up">
+            <div class="beneficio-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Resultado desde a 1ª sessão</h3>
+            <p>Você sai diferente de como entrou. Nas semanas seguintes, o corpo continua o trabalho.</p>
+          </div>
+          <div class="beneficio-card fade-up">
+            <div class="beneficio-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Sem corte, sem agulha</h3>
+            <p>Zero invasão. Nenhum tempo de recuperação. Você pode retomar sua rotina no mesmo dia.</p>
+          </div>
+          <div class="beneficio-card fade-up">
+            <div class="beneficio-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <h3>Protocolo exclusivo para você</h3>
+            <p>Nenhuma sessão é igual à outra. O protocolo é montado para o seu corpo e suas regiões.</p>
+          </div>
+          <div class="beneficio-card fade-up">
+            <div class="beneficio-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Mulheres e homens de qualquer idade</h3>
+            <p>Casos documentados com hipotireoidismo, menopausa e pacientes de 60+ anos com resultados expressivos.</p>
+          </div>
+          <div class="beneficio-card fade-up">
+            <div class="beneficio-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Técnica pioneira — só existe aqui</h3>
+            <p>A CRIO DA MARI foi desenvolvida por Maria Antonieta. Você não encontra esse protocolo em nenhuma outra clínica.</p>
+          </div>
+          <div class="beneficio-card fade-up">
+            <div class="beneficio-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3>5,0 estrelas com 74 avaliações</h3>
+            <p>Você pode verificar cada uma das avaliações no Google antes de decidir. A reputação é o portfólio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESULTADOS ===================== -->
+    <section class="resultados" id="resultados">
+      <div class="container">
+
+        <div class="section-header fade-up">
+          <h2 class="section-title" style="color: var(--color-text-light);">Os números são reais.<br>As histórias também.</h2>
+          <p class="section-subtitle" style="color: var(--color-text-light-muted);">
+            Cada resultado abaixo tem nome, tem história, tem lágrima de emoção.
+            Não são fotos de banco de imagens. São pacientes que chegaram com dúvida
+            e saíram com a vida transformada.
+          </p>
+        </div>
+
+        <div class="resultados__grid">
+          <div class="resultado-card fade-up">
+            <span class="resultado-card__numero">-53 cm</span>
+            <span class="resultado-card__label">de abdômen</span>
+            <p class="resultado-card__detalhe">"Um resultado que ela mesma não acreditava"</p>
+          </div>
+          <div class="resultado-card fade-up">
+            <span class="resultado-card__numero">-14 kg</span>
+            <span class="resultado-card__label">-56 cm de abdômen</span>
+            <p class="resultado-card__detalhe">Do GG para o M</p>
+          </div>
+          <div class="resultado-card fade-up">
+            <span class="resultado-card__numero">-58,5 cm</span>
+            <span class="resultado-card__label">de gordura abdominal</span>
+            <p class="resultado-card__detalhe">Do 42 para o 36 em calça</p>
+          </div>
+          <div class="resultado-card fade-up">
+            <span class="resultado-card__numero">-11 kg</span>
+            <span class="resultado-card__label">do 46 para o 38</span>
+            <p class="resultado-card__detalhe">"Me sinto outra pessoa desde o começo"</p>
+          </div>
+          <div class="resultado-card fade-up">
+            <span class="resultado-card__numero">do 40</span>
+            <span class="resultado-card__label">para o 36</span>
+            <p class="resultado-card__detalhe">Mamãe magrinha de novo — seis anos depois do parto</p>
+          </div>
+          <div class="resultado-card fade-up">
+            <span class="resultado-card__numero">do 46</span>
+            <span class="resultado-card__label">para o 38</span>
+            <p class="resultado-card__detalhe">Casos com hipotireoidismo e menopausa documentados</p>
+          </div>
+        </div>
+
+        <!-- Carrossel de resultados reais — vídeos antes/depois -->
+        <div class="resultados__carousel fade-up" id="resultados-carousel">
+          <div class="carousel__track" id="carousel-track">
+
+            <div class="carousel__slide">
+              <video src="assets/videos/resultado-video-01.mp4"
+                     poster="assets/images/resultado-carousel-01.jpg"
+                     autoplay muted loop playsinline
+                     aria-label="Vídeo antes e depois — CRIO DA MARI, abdômen, 1 sessão"></video>
+            </div>
+
+            <div class="carousel__slide">
+              <video src="assets/videos/resultado-video-02.mp4"
+                     poster="assets/images/resultado-carousel-02.jpg"
+                     autoplay muted loop playsinline
+                     aria-label="Vídeo antes e depois — CRIO DA MARI, costas"></video>
+            </div>
+
+            <div class="carousel__slide">
+              <video src="assets/videos/resultado-video-03.mp4"
+                     poster="assets/images/resultado-carousel-03.jpg"
+                     autoplay muted loop playsinline
+                     aria-label="Vídeo antes e depois — CRIO DA MARI, flancos e cintura"></video>
+            </div>
+
+            <div class="carousel__slide">
+              <video src="assets/videos/resultado-video-04.mp4"
+                     poster="assets/images/resultado-carousel-04.jpg"
+                     autoplay muted loop playsinline
+                     aria-label="Vídeo antes e depois — CRIO DA MARI, abdômen frontal"></video>
+            </div>
+
+            <div class="carousel__slide">
+              <video src="assets/videos/resultado-video-05.mp4"
+                     poster="assets/images/resultado-carousel-05.jpg"
+                     autoplay muted loop playsinline
+                     aria-label="Vídeo antes e depois — CRIO DA MARI, cintura lateral"></video>
+            </div>
+
+          </div><!-- /carousel__track -->
+
+          <button class="carousel__btn carousel__btn--prev" id="carousel-prev" aria-label="Resultado anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="carousel__btn carousel__btn--next" id="carousel-next" aria-label="Próximo resultado">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+
+          <div class="carousel__dots" id="carousel-dots" role="tablist" aria-label="Navegar resultados">
+            <button class="carousel__dot is-active" role="tab" aria-selected="true"  aria-label="Resultado 1" data-index="0"></button>
+            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Resultado 2" data-index="1"></button>
+            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Resultado 3" data-index="2"></button>
+            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Resultado 4" data-index="3"></button>
+            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Resultado 5" data-index="4"></button>
+          </div>
+
+        </div><!-- /resultados__carousel -->
+
+        <div class="resultado-citacao fade-up">
+          <blockquote>
+            "Chorou de alegria, de gratidão, de alívio. Porque percebeu que não era sobre estética.
+            Era sobre se reencontrar."
+          </blockquote>
+          <cite>— Maria Antonieta, sobre uma de suas pacientes</cite>
+        </div>
+
+        <!-- CTA intermediário -->
+        <div class="cta-intermediario fade-up">
+          <a href="https://wa.me/5579991598171?text=Olá%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avaliação%20gratuita"
+             class="btn btn--cta btn--lg"
+             target="_blank" rel="noopener">
+            Quero o meu resultado também
+          </a>
+          <p class="cta-intermediario__sub">Avaliação gratuita · Sem compromisso</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section class="servicos" id="servicos">
+      <div class="container">
+
+        <div class="section-header fade-up">
+          <h2 class="section-title">O que a CRIO DA MARI trata</h2>
+          <p class="section-subtitle">
+            Protocolo personalizado para cada região — nenhuma sessão é igual.
+          </p>
+        </div>
+
+        <div class="servicos__grid">
+
+          <div class="servico-card fade-up">
+            <div class="servico-card__icon">
+              <!-- Ícone de corpo / abdômen -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 2C8 2 5 5 5 9c0 2 .5 4 1.5 5.5L8 22h8l1.5-7.5C18.5 13 19 11 19 9c0-4-3-7-7-7z"/>
+              </svg>
+            </div>
+            <h3 class="servico-card__nome">Abdômen e Região Infraumbilical</h3>
+            <p class="servico-card__desc">A região que mais incomoda e que menos responde à academia. Barriga definida sem cirurgia, sem tempo fora da rotina.</p>
+          </div>
+
+          <div class="servico-card fade-up">
+            <div class="servico-card__icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M8 3c-1 2-2 5-2 9s1 7 2 9M16 3c1 2 2 5 2 9s-1 7-2 9M5 12h14"/>
+              </svg>
+            </div>
+            <h3 class="servico-card__nome">Flancos e Lateral da Cintura</h3>
+            <p class="servico-card__desc">Protocolo técnico aprofundado para a gordura lateral. Cintura delineada — roupas que fecham sem apertar.</p>
+          </div>
+
+          <div class="servico-card fade-up">
+            <div class="servico-card__icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M6 3c0 9 12 9 12 18M6 21c0-9 12-9 12-18"/>
+              </svg>
+            </div>
+            <h3 class="servico-card__nome">Costas e Região Dorsal</h3>
+            <p class="servico-card__desc">Gordura que aparece nas costas e laterais do sutiã. Conforto e confiança com qualquer peça de roupa.</p>
+          </div>
+
+          <div class="servico-card fade-up">
+            <div class="servico-card__icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <ellipse cx="12" cy="14" rx="5" ry="7"/>
+                <path d="M9 7c0-2 1.5-4 3-4s3 2 3 4"/>
+              </svg>
+            </div>
+            <h3 class="servico-card__nome">Culote e Quadril</h3>
+            <p class="servico-card__desc">Redução volumétrica da gordura externa das coxas. Calças e jeans que vestem como devem.</p>
+          </div>
+
+          <div class="servico-card servico-card--destaque fade-up">
+            <div class="servico-card__badge">Homens também</div>
+            <div class="servico-card__icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="10" cy="8" r="4"/><path d="M16 8h2m0 0 2 2m-2-2 2-2M2 20v-1a6 6 0 0 1 6-6h4"/>
+              </svg>
+            </div>
+            <h3 class="servico-card__nome">Gordura Abdominal Masculina</h3>
+            <p class="servico-card__desc">O cuidado masculino tem o mesmo resultado. Barriga, flancos e peitoral — homem mais confiante e seguro no próprio corpo.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COMO FUNCIONA ===================== -->
+    <section class="como-funciona" id="como-funciona">
+      <div class="container">
+
+        <div class="section-header fade-up">
+          <h2 class="section-title">Como é o processo — do início ao resultado</h2>
+          <p class="section-subtitle">
+            Quatro passos simples. Você não precisa saber nada de estética para começar.
+          </p>
+        </div>
+
+        <div class="como-funciona__inner">
+
+        <!-- Imagem do procedimento -->
+        <div class="como-funciona__foto fade-up">
+          <img src="assets/images/procedimento.jpg"
+               alt="Marcação do protocolo personalizado CRIO DA MARI na clínica"
+               loading="lazy">
+          <div class="como-funciona__foto-caption">Mapeamento preciso antes de cada sessão</div>
+        </div>
+
+        <div class="steps">
+
+          <div class="step fade-up">
+            <div class="step__number">01</div>
+            <div class="step__content">
+              <h3 class="step__title">Você entra em contato</h3>
+              <p class="step__desc">Manda uma mensagem no WhatsApp. Sem formulários complicados, sem esperar dias por resposta. A equipe responde rápido e agenda sua avaliação.</p>
+            </div>
+          </div>
+
+          <div class="step fade-up">
+            <div class="step__number">02</div>
+            <div class="step__content">
+              <h3 class="step__title">Avaliação presencial gratuita</h3>
+              <p class="step__desc">Na clínica, Mari avalia as regiões que te incomodam, entende seu histórico e monta um protocolo personalizado. Você sai sabendo exatamente o que vai ser feito.</p>
+            </div>
+          </div>
+
+          <div class="step fade-up">
+            <div class="step__number">03</div>
+            <div class="step__content">
+              <h3 class="step__title">A sessão da CRIO DA MARI</h3>
+              <p class="step__desc">O procedimento não invasivo é aplicado nas regiões tratadas. Sem corte, sem agulha. Você fica confortável. Não há tempo de recuperação.</p>
+            </div>
+          </div>
+
+          <div class="step fade-up">
+            <div class="step__number">04</div>
+            <div class="step__content">
+              <h3 class="step__title">Resultado desde a 1ª sessão</h3>
+              <p class="step__desc">Você já percebe diferença logo após a sessão. Nos dias seguintes, o corpo continua eliminando a gordura tratada. Os centímetros vão embora — e com eles, a insegurança.</p>
+            </div>
+          </div>
+
+        </div><!-- /steps -->
+        </div><!-- /como-funciona__inner -->
+      </div>
+    </section>
+
+    <!-- ===================== DEPOIMENTOS ===================== -->
+    <section class="depoimentos" id="depoimentos">
+      <div class="container">
+
+        <div class="section-header fade-up">
+          <h2 class="section-title" style="color: var(--color-text-light);">O que dizem as pessoas que já passaram por aqui</h2>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats fade-up">
+          <div class="stat">
+            <span class="stat__number">5,0</span>
+            <span class="stat__label">⭐ no Google</span>
+          </div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat__number">74</span>
+            <span class="stat__label">avaliações verificadas</span>
+          </div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat__number">38K</span>
+            <span class="stat__label">seguidores verificados ✓</span>
+          </div>
+        </div>
+
+        <!-- Depoimentos -->
+        <div class="testimonials__grid">
+
+          <article class="testimonial-card fade-up">
+            <div class="testimonial-card__header">
+              <img src="assets/images/depoimento-homem.jpg"
+                   alt="Paciente masculino satisfeito com resultado CRIO DA MARI"
+                   class="testimonial-card__foto" width="56" height="56" loading="lazy">
+              <div>
+                <div class="testimonial-card__stars" aria-label="5 estrelas">★★★★★</div>
+                <cite class="testimonial-card__author"><strong>Paciente masculino</strong> — Aracaju/SE</cite>
+              </div>
+            </div>
+            <blockquote class="testimonial-card__text">
+              "Venham aqui, vocês não vão se arrepender. Indico e recomendo, pode ir com certeza.
+              O resultado é verdadeiro e acontece um anjo de profissional."
+            </blockquote>
+          </article>
+
+          <article class="testimonial-card fade-up">
+            <div class="testimonial-card__header">
+              <img src="assets/images/depoimento-emocao.jpg"
+                   alt="Paciente emocionada com resultado CRIO DA MARI"
+                   class="testimonial-card__foto" width="56" height="56" loading="lazy">
+              <div>
+                <div class="testimonial-card__stars" aria-label="5 estrelas">★★★★★</div>
+                <cite class="testimonial-card__author"><strong>Paciente feminina</strong> — Aracaju/SE</cite>
+              </div>
+            </div>
+            <blockquote class="testimonial-card__text">
+              "Não consigo acreditar. Eu não esperava uma cinturinha! Dei quase cinco sacolas
+              de roupa que já não davam mais em mim. Agora posso usar biquíni.
+              Felicidade, gratidão."
+            </blockquote>
+          </article>
+
+          <article class="testimonial-card fade-up">
+            <div class="testimonial-card__header">
+              <img src="assets/images/depoimento-satisfeita.jpg"
+                   alt="Paciente satisfeita após tratamento Maria Antonieta Estética"
+                   class="testimonial-card__foto" width="56" height="56" loading="lazy">
+              <div>
+                <div class="testimonial-card__stars" aria-label="5 estrelas">★★★★★</div>
+                <cite class="testimonial-card__author"><strong>Paciente feminina</strong> — Aracaju/SE</cite>
+              </div>
+            </div>
+            <blockquote class="testimonial-card__text">
+              "Me sinto outra pessoa desde o começo. Me sinto leve. Mudou tudo na minha vida.
+              Se você estiver com dificuldades com roupas, não tem dúvida — pode ir."
+            </blockquote>
+          </article>
+
+          <article class="testimonial-card fade-up">
+            <div class="testimonial-card__header">
+              <img src="assets/images/depoimento-naldson.jpg"
+                   alt="Naldson San — avaliação Google 5 estrelas Maria Antonieta Estética"
+                   class="testimonial-card__foto" width="56" height="56" loading="lazy">
+              <div>
+                <div class="testimonial-card__stars" aria-label="5 estrelas">★★★★★</div>
+                <cite class="testimonial-card__author"><strong>Naldson San</strong> — Google ⭐⭐⭐⭐⭐</cite>
+              </div>
+            </div>
+            <blockquote class="testimonial-card__text">
+              "Um serviço magnífico que vai elevar sua autoestima. Quem já se sentiu refém
+              da camisa ao ir à praia vai entender. O trabalho da Maria Antonieta faz você
+              se sentir especial. Os resultados são extremamente perfeitos."
+            </blockquote>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE MARI ===================== -->
+    <section class="sobre" id="sobre">
+      <div class="container">
+
+        <div class="sobre__inner">
+
+          <!-- ASSET-IMAGEM: foto-mari
+               Local: seção "Sobre Mari", foto da profissional
+               Dimensão: 480x560px (desktop) / 320x380px (mobile)
+               Proporção: 6:7
+               Contexto: Maria Antonieta em jaleco branco, expressão acolhedora e confiante,
+                         fundo da clínica ou fundo neutro claro. Deve transmitir proximidade
+                         e autoridade ao mesmo tempo.
+               Formato: JPG ou WebP
+               Arquivo: assets/images/foto-mari.jpg -->
+          <div class="sobre__foto">
+            <img src="assets/images/mari-fundadora.jpg"
+                 alt="Maria Antonieta — fundadora e especialista da técnica CRIO DA MARI"
+                 class="sobre__foto-img"
+                 loading="lazy">
+          </div>
+
+          <div class="sobre__content fade-up">
+            <span class="sobre__label">A profissional por trás da transformação</span>
+            <h2 class="sobre__title">Maria Antonieta não entrou na estética para fazer procedimentos.</h2>
+            <p class="sobre__text">
+              Ela entrou para cumprir um propósito: devolver às pessoas a confiança que a vida foi tomando.
+            </p>
+            <p class="sobre__text">
+              Com anos de estudo e aperfeiçoamento, ela desenvolveu a CRIO DA MARI — uma técnica que não existe
+              em mais nenhum lugar do mesmo jeito. Uma criolipólise personalizada, protocolo por protocolo,
+              corpo por corpo. Não é uma fórmula. É uma leitura cuidadosa de cada paciente.
+            </p>
+            <blockquote class="sobre__quote">
+              "Não olho para o meu paciente com julgamento. Olho com propósito.
+              Pego na mão e digo: a gente vai acinturar, vai modelar, mas principalmente vai devolver
+              o que você perdeu — <strong>a confiança</strong>."
+            </blockquote>
+            <div class="sobre__numeros">
+              <div class="sobre__num">
+                <span class="sobre__num-valor">38K</span>
+                <span class="sobre__num-label">seguidores verificados</span>
+              </div>
+              <div class="sobre__num">
+                <span class="sobre__num-valor">5,0</span>
+                <span class="sobre__num-label">estrelas no Google</span>
+              </div>
+              <div class="sobre__num">
+                <span class="sobre__num-valor">2ª</span>
+                <span class="sobre__num-label">unidade em abertura</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== DIFERENCIAIS ===================== -->
+    <section class="diferenciais" id="diferenciais">
+      <div class="container">
+
+        <div class="section-header fade-up">
+          <h2 class="section-title">Por que a CRIO DA MARI é diferente de qualquer coisa que você já tentou</h2>
+        </div>
+
+        <div class="diferenciais__list">
+
+          <div class="diferencial-item fade-up">
+            <div class="diferencial-item__numero">01</div>
+            <div class="diferencial-item__content">
+              <h3>Técnica exclusiva — só existe aqui</h3>
+              <p>A CRIO DA MARI não é um equipamento comprado numa loja. É uma metodologia desenvolvida e refinada por Maria Antonieta ao longo de anos. Você não encontra esse protocolo em nenhuma outra clínica de Aracaju. Você está contratando um resultado específico, não um procedimento genérico.</p>
+            </div>
+          </div>
+
+          <div class="diferencial-item fade-up">
+            <div class="diferencial-item__numero">02</div>
+            <div class="diferencial-item__content">
+              <h3>Resultado em uma única sessão — não um tratamento de meses</h3>
+              <p>A maioria das técnicas de redução de gordura pede 6, 8, 10 sessões. A CRIO DA MARI foi desenvolvida para entregar resultado desde a primeira. Não quer dizer que uma sessão resolve tudo para sempre — mas você já sai diferente de como entrou. Isso muda a decisão de fazer.</p>
+            </div>
+          </div>
+
+          <div class="diferencial-item fade-up">
+            <div class="diferencial-item__numero">03</div>
+            <div class="diferencial-item__content">
+              <h3>Sem cirurgia, sem agulha, sem recuperação</h3>
+              <p>A principal objeção de quem quer eliminar gordura é o medo do procedimento invasivo. A CRIO DA MARI remove essa objeção: não tem corte, não tem agulha, não tem anestesia, não tem tempo parado. Você pode agendar para um horário de almoço, se quiser.</p>
+            </div>
+          </div>
+
+          <div class="diferencial-item fade-up">
+            <div class="diferencial-item__numero">04</div>
+            <div class="diferencial-item__content">
+              <h3>Atende homens — com o mesmo resultado</h3>
+              <p>O cuidado masculino com o corpo ainda é tratado como tabu. Maria Antonieta foi uma das primeiras a comunicar abertamente para homens em Aracaju — e os resultados documentados provam que a técnica funciona da mesma forma.</p>
+            </div>
+          </div>
+
+          <div class="diferencial-item fade-up">
+            <div class="diferencial-item__numero">05</div>
+            <div class="diferencial-item__content">
+              <h3>5,0 estrelas com 74 avaliações verificadas no Google</h3>
+              <p>Qualquer clínica pode dizer que tem bom atendimento. 74 clientes que escreveram avaliações reais com nota máxima é uma prova diferente. Antes de agendar, você pode verificar cada uma dessas avaliações.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq" id="faq">
+      <div class="container">
+
+        <div class="section-header fade-up">
+          <h2 class="section-title">Perguntas frequentes</h2>
+          <p class="section-subtitle">Tire suas dúvidas antes de agendar</p>
+        </div>
+
+        <div class="faq__list" role="list">
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              O que é a CRIO DA MARI?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>É uma criolipólise personalizada — técnica que usa temperatura baixa para eliminar células de gordura localizada sem cirurgia, sem corte e sem agulha. A "CRIO DA MARI" é o nome dado ao protocolo exclusivo desenvolvido por Maria Antonieta, que combina técnica, equipamento e personalização de aplicação para cada paciente.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Em quantas sessões eu vejo resultado?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>O diferencial da técnica é que o resultado começa na primeira sessão. Você já percebe diferença após a aplicação. Nas semanas seguintes, o corpo continua eliminando as células tratadas. Dependendo do volume de gordura e das regiões tratadas, pode ser necessário mais de uma sessão — isso é avaliado individualmente na consulta.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Dói? Tem recuperação? Vou conseguir trabalhar depois?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Não há corte, não há agulha, não há anestesia. O procedimento é realizado com você confortável — dá para conversar durante a sessão. Não há tempo de recuperação. Você pode retomar suas atividades normais imediatamente após.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Quais regiões podem ser tratadas?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Abdômen, flancos (lateral da cintura), costas, culote e região infraumbilical são as principais. O protocolo é montado com base nas regiões que mais te incomodam — não há fórmula padrão.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Funciona para homens também?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Sim. Maria Antonieta trata homens com a mesma técnica e os mesmos resultados documentados. A gordura abdominal masculina responde muito bem ao protocolo. Temos casos reais de homens com resultados expressivos.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Tenho hipotireoidismo ou menopausa — posso fazer?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Sim. A clínica tem casos documentados de pacientes com hipotireoidismo e menopausa com resultados expressivos. Na avaliação, Maria Antonieta vai considerar seu histórico de saúde para montar o protocolo mais adequado para você.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Como funciona a avaliação gratuita?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Você agenda pelo WhatsApp. Na consulta, Mari avalia as regiões que te incomodam, explica o que a técnica pode fazer no seu caso e apresenta o protocolo recomendado com os valores. Sem compromisso — você decide depois da avaliação se quer continuar.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="cta-final" id="contato">
+      <div class="cta-final__bg"></div>
+      <div class="cta-final__overlay"></div>
+
+      <div class="container cta-final__inner fade-up">
+        <span class="cta-final__badge">✦ Avaliação gratuita · Sem compromisso</span>
+        <h2 class="cta-final__headline">
+          Você já chegou até aqui porque a gordura localizada te incomoda há mais tempo do que deveria.
+          <em>Não precisa continuar assim.</em>
+        </h2>
+        <p class="cta-final__sub">
+          A avaliação é gratuita. O protocolo é personalizado para o seu corpo.
+          O resultado começa na primeira sessão.
+        </p>
+
+        <a href="https://wa.me/5579991598171?text=Olá%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avaliação%20gratuita"
+           class="btn btn--cta btn--xl"
+           target="_blank" rel="noopener">
+          Agendar minha avaliação gratuita
+        </a>
+
+        <p class="cta-final__risk">
+          Respondemos no mesmo dia · (79) 99159-8171
+        </p>
+
+        <div class="cta-final__trust">
+          <span>5,0 ⭐ no Google</span>
+          <span>·</span>
+          <span>74 avaliações verificadas</span>
+          <span>·</span>
+          <span>38.100 seguidores no Instagram</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__logo">
+        <svg class="footer__logo-svg" viewBox="0 0 230 56" xmlns="http://www.w3.org/2000/svg" aria-label="Maria Antonieta Estética" role="img">
+          <text x="115" y="36"
+                text-anchor="middle"
+                font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif"
+                font-style="italic"
+                font-weight="600"
+                font-size="32"
+                fill="#D4AA4A">maria antonieta</text>
+          <text x="115" y="51"
+                text-anchor="middle"
+                font-family="'DM Sans', sans-serif"
+                font-weight="400"
+                font-size="10"
+                fill="#D4AA4A"
+                letter-spacing="4.5">esteticista</text>
+        </svg>
+      </div>
+
+      <div class="footer__info">
+        <p>R. Dr. Célso Oliva, 316 — Bairro 13 de Julho, Aracaju/SE</p>
+        <p>
+          <a href="tel:+5579991598171">(79) 99159-8171</a>
+          &nbsp;·&nbsp;
+          <a href="https://wa.me/5579991598171" target="_blank" rel="noopener">WhatsApp</a>
+          &nbsp;·&nbsp;
+          <a href="https://instagram.com/mariaantonietaestetica" target="_blank" rel="noopener">@mariaantonietaestetica</a>
+        </p>
+        <p class="footer__hours">Abre terça a partir das 09h00</p>
+      </div>
+
+      <p class="footer__copy">© 2025 Maria Antonieta Estética. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLUTUANTE ===================== -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5579991598171?text=Olá%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avaliação%20gratuita"
+     target="_blank"
+     rel="noopener"
+     aria-label="Falar no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-float__label">Agendar avaliação</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
