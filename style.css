@@ -580,71 +580,108 @@ section { padding: var(--section-padding) 0; }
   .resultados__grid { grid-template-columns: repeat(3, 1fr); }
 }
 
-/* ── Carrossel antes/depois ── */
-.resultados__carousel {
-  position: relative;
-  margin-bottom: clamp(40px, 5vw, 56px);
+/* ── Carrossel click-to-play (cards verticais 9:16) ── */
+.resultados__viewport {
   overflow: hidden;
+  margin-bottom: clamp(24px, 3vw, 32px);
 }
 
-.carousel__track {
+.resultados__track {
   display: flex;
-  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  gap: 12px;
+  transition: transform 0.42s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   will-change: transform;
 }
 
-.carousel__slide {
-  flex-shrink: 0;
-  width: 100%;
-  padding: 0 6px;
-  box-sizing: border-box;
-}
-
-.carousel__slide video,
-.carousel__slide img {
-  width: 100%;
-  height: 420px;
-  object-fit: cover;
-  object-position: center top;
-  display: block;
+.resultados__track .resultado-card {
+  flex: 0 0 calc(50% - 6px);
+  max-width: 260px;
+  position: relative;
   border-radius: var(--radius-md);
-  background: var(--color-dark);
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--color-dark-mid);
+  /* reset stat-card styles */
+  display: block;
+  padding: 0;
+  text-align: left;
 }
 
-/* Botões prev/next */
-.carousel__btn {
+.resultado-card__video-wrap {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  position: relative;
+  background: var(--color-dark-mid);
+}
+
+.resultado-card__video-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.resultado-card__poster {
   position: absolute;
-  top: calc(50% - 20px);
-  width: 44px;
-  height: 44px;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  transition: opacity 0.3s ease;
+}
+
+.resultado-card__play-btn {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+.resultados__track .resultado-card.playing .resultado-card__play-btn { opacity: 0; }
+
+/* Navegação: botões + dots em linha */
+.resultados__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: clamp(32px, 4vw, 48px);
+}
+
+.resultados__btn {
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
-  background: rgba(61, 26, 39, 0.80);
+  background: rgba(90, 38, 64, 0.7);
   border: 1.5px solid rgba(196, 123, 138, 0.35);
   color: var(--color-text-light);
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  z-index: 10;
+  flex-shrink: 0;
   transition: background var(--transition), transform var(--transition);
-  backdrop-filter: blur(4px);
 }
-.carousel__btn:hover {
+.resultados__btn:hover:not(:disabled) {
   background: var(--color-cta);
   transform: scale(1.08);
 }
-.carousel__btn--prev { left: 10px; }
-.carousel__btn--next { right: 10px; }
-
-/* Dots */
-.carousel__dots {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  padding-top: 16px;
+.resultados__btn:disabled {
+  opacity: 0.3;
+  cursor: default;
 }
 
-.carousel__dot {
+.resultados__dots {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.carousel-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -654,22 +691,17 @@ section { padding: var(--section-padding) 0; }
   padding: 0;
   transition: background var(--transition), width var(--transition);
 }
-.carousel__dot.is-active {
+.carousel-dot.active {
   background: var(--color-cta);
-  width: 24px;
+  width: 28px;
   border-radius: 4px;
 }
 
 @media (min-width: 640px) {
-  .carousel__slide { width: 50%; }
-  .carousel__slide video,
-  .carousel__slide img { height: 480px; }
+  .resultados__track .resultado-card { flex: 0 0 calc(33.333% - 8px); max-width: 280px; }
 }
-
 @media (min-width: 1024px) {
-  .carousel__slide { width: 33.333%; }
-  .carousel__slide video,
-  .carousel__slide img { height: 520px; }
+  .resultados__track .resultado-card { flex: 0 0 calc(25% - 9px); max-width: 300px; }
 }
 
 /* ===================== SERVIÇOS ===================== */

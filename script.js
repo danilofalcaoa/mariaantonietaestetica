@@ -112,116 +112,149 @@
   elements.forEach(el => observer.observe(el));
 })();
 
-/* ===================== CARROSSEL DE RESULTADOS ===================== */
+/* ===================== CARROSSEL DE RESULTADOS (click-to-play) ===================== */
 (function initCarousel() {
-  const track   = document.getElementById('carousel-track');
-  const prevBtn = document.getElementById('carousel-prev');
-  const nextBtn = document.getElementById('carousel-next');
-  const dotsEl  = document.getElementById('carousel-dots');
-  if (!track || !prevBtn || !nextBtn || !dotsEl) return;
+  var track    = document.getElementById('resultadosTrack');
+  var prevBtn  = document.getElementById('resultadosPrev');
+  var nextBtn  = document.getElementById('resultadosNext');
+  var dotsWrap = document.getElementById('resultadosDots');
 
-  const slides = track.querySelectorAll('.carousel__slide');
-  const dots   = dotsEl.querySelectorAll('.carousel__dot');
-  const total  = slides.length;
-  let current  = 0;
-  let autoTimer = null;
-  let perView   = 1;
+  if (!track) return;
 
-  function getPerView() {
-    if (window.innerWidth >= 1024) return 3;
-    if (window.innerWidth >= 640)  return 2;
-    return 1;
+  var cards      = Array.from(track.querySelectorAll('.resultado-card'));
+  var total      = cards.length;
+  var current    = 0;
+  var activeVideo = null;
+
+  function visibleCount() {
+    if (window.innerWidth >= 1024) return 4;
+    if (window.innerWidth >= 640)  return 3;
+    return 2;
   }
 
-  function updateSlideWidths() {
-    perView = getPerView();
-    const pct = 100 / perView;
-    slides.forEach(s => { s.style.width = pct + '%'; });
+  function cardStep() {
+    if (!cards[0]) return 0;
+    var style = window.getComputedStyle(track);
+    var gap   = parseFloat(style.gap) || 12;
+    return cards[0].offsetWidth + gap;
   }
 
   function maxIndex() {
-    return Math.max(0, total - perView);
+    return Math.max(0, total - visibleCount());
   }
 
-  function getVisibleIndices() {
-    const visible = [];
-    for (let i = current; i < current + perView && i < total; i++) visible.push(i);
-    return visible;
+  function buildDots() {
+    dotsWrap.innerHTML = '';
+    var steps = maxIndex() + 1;
+    for (var i = 0; i < steps; i++) {
+      var d = document.createElement('button');
+      d.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+      d.setAttribute('aria-label', 'Resultado ' + (i + 1));
+      (function(idx) {
+        d.addEventListener('click', function() { goTo(idx); });
+      })(i);
+      dotsWrap.appendChild(d);
+    }
   }
 
-  function syncVideos() {
-    const visible = getVisibleIndices();
-    slides.forEach((slide, i) => {
-      const vid = slide.querySelector('video');
-      if (!vid) return;
-      if (visible.includes(i)) {
-        vid.play().catch(() => {});
-      } else {
-        vid.pause();
-      }
-    });
+  function updateDots() {
+    var dots = dotsWrap.querySelectorAll('.carousel-dot');
+    dots.forEach(function(d, i) { d.classList.toggle('active', i === current); });
+  }
+
+  function updateButtons() {
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current >= maxIndex();
   }
 
   function goTo(index) {
-    perView = getPerView();
     current = Math.max(0, Math.min(index, maxIndex()));
-    const pct = (100 / perView) * current;
-    track.style.transform = `translateX(-${pct}%)`;
+    track.style.transform = 'translateX(-' + (cardStep() * current) + 'px)';
+    updateDots();
+    updateButtons();
+  }
 
-    dots.forEach((d, i) => {
-      const active = (i === current);
-      d.classList.toggle('is-active', active);
-      d.setAttribute('aria-selected', String(active));
+  prevBtn.addEventListener('click', function() { goTo(current - 1); });
+  nextBtn.addEventListener('click', function() { goTo(current + 1); });
+
+  // Touch / swipe
+  var touchStartX = 0;
+  track.addEventListener('touchstart', function(e) {
+    touchStartX = e.changedTouches[0].clientX;
+  }, { passive: true });
+  track.addEventListener('touchend', function(e) {
+    var dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 40) goTo(dx < 0 ? current + 1 : current - 1);
+  }, { passive: true });
+
+  // Click para play/pause
+  cards.forEach(function(card) {
+    card.addEventListener('click', function() {
+      var video  = card.querySelector('video');
+      var poster = card.querySelector('.resultado-card__poster');
+      if (!video) return;
+
+      // Pausar se já tocando
+      if (card.classList.contains('playing')) {
+        video.pause();
+        card.classList.remove('playing');
+        if (poster) poster.style.opacity = '1';
+        activeVideo = null;
+        return;
+      }
+
+      // Pausar card anterior
+      if (activeVideo && activeVideo !== video) {
+        var prevCard = activeVideo.closest('.resultado-card');
+        activeVideo.pause();
+        if (prevCard) {
+          prevCard.classList.remove('playing');
+          var prevPoster = prevCard.querySelector('.resultado-card__poster');
+          if (prevPoster) prevPoster.style.opacity = '1';
+        }
+      }
+
+      // Tocar este card
+      if (poster) poster.style.opacity = '0';
+      card.classList.add('playing');
+      activeVideo = video;
+      video.play().catch(function() {});
     });
-
-    syncVideos();
-  }
-
-  function next() { goTo(current + 1 > maxIndex() ? 0 : current + 1); }
-  function prev() { goTo(current - 1 < 0 ? maxIndex() : current - 1); }
-
-  function startAuto() {
-    stopAuto();
-    autoTimer = setInterval(next, 8000);
-  }
-  function stopAuto() {
-    if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
-  }
-
-  nextBtn.addEventListener('click', () => { next(); startAuto(); });
-  prevBtn.addEventListener('click', () => { prev(); startAuto(); });
-
-  dots.forEach((dot, i) => {
-    dot.addEventListener('click', () => { goTo(i); startAuto(); });
   });
 
-  // Pausar no hover / toque
-  const container = document.getElementById('resultados-carousel');
-  if (container) {
-    container.addEventListener('mouseenter', stopAuto);
-    container.addEventListener('mouseleave', startAuto);
-    container.addEventListener('touchstart', stopAuto, { passive: true });
-    container.addEventListener('touchend',   startAuto, { passive: true });
+  // Pausar vídeos ao sair da viewport
+  if ('IntersectionObserver' in window) {
+    var videoObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (!entry.isIntersecting) {
+          var card  = entry.target;
+          var video = card.querySelector('video');
+          var poster = card.querySelector('.resultado-card__poster');
+          if (video && !video.paused) {
+            video.pause();
+            card.classList.remove('playing');
+            if (poster) poster.style.opacity = '1';
+            if (activeVideo === video) activeVideo = null;
+          }
+        }
+      });
+    }, { threshold: 0.3 });
+    cards.forEach(function(card) { videoObserver.observe(card); });
   }
 
-  // Swipe toque
-  let touchX = 0;
-  track.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
-  track.addEventListener('touchend', e => {
-    const diff = touchX - e.changedTouches[0].clientX;
-    if (Math.abs(diff) > 40) { diff > 0 ? next() : prev(); startAuto(); }
-  }, { passive: true });
-
-  // Recalcular ao redimensionar
-  window.addEventListener('resize', () => {
-    updateSlideWidths();
-    goTo(current);
-  }, { passive: true });
-
   // Init
-  updateSlideWidths();
-  goTo(0);
-  startAuto();
+  buildDots();
+  updateButtons();
+
+  // Recalcular no resize
+  var resizeTimer;
+  window.addEventListener('resize', function() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function() {
+      buildDots();
+      goTo(Math.min(current, maxIndex()));
+    }, 150);
+  });
 })();
 
 /* ===================== FAQ — ACCORDION ===================== */
